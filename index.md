@@ -30,7 +30,7 @@ E-mail: ![youjian](/fig/youjian.png)
 
 #### <span style="color:red">News</span>
 
-**[2026.10]** One paper is accepted at ISSCC 2027.
+**[2026.10]** One paper is accepted at <span style="color:red">ISSCC 2027</span>.
 
 **[2026.02]** Become an <span style="color:red">IEEE Senior Member</span>.
 

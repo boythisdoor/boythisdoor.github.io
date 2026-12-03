@@ -1,13 +1,9 @@
 title: K. Shi
 logo: /fig/xingming_zhuan.PNG
 description: IC designer.
-show_downloads: true
 google_analytics:
 theme: jekyll-theme-minimal
 encoding: "utf-8"
-
-footer:
-  - <script type='text/javascript' id='clustrmaps' src='//cdn.clustrmaps.com/map_v2.js?cl=ffffff&w=300&t=tt&d=RrdFrlQEXegADWJVAyTaqhe3rDF1QcXml9jtcZ15r8U'></script>
 
 author:
   name             : "Dr."
@@ -55,6 +51,5 @@ plugins:
   - jekyll-include-cache
 
 include:
-  - .htaccess
   - _pages
   - .well-known
