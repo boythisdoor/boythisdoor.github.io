@@ -48,6 +48,3 @@ E-mail: ![youjian](/fig/youjian.png)
 
 
 [More...](./news)
-
-\
-<script type='text/javascript' id='clustrmaps' src='//cdn.clustrmaps.com/map_v2.js?cl=ffffff&w=300&t=tt&d=RrdFrlQEXegADWJVAyTaqhe3rDF1QcXml9jtcZ15r8U'></script>
