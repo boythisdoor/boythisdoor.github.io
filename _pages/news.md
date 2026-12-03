@@ -7,6 +7,8 @@ modified: 5-28-2019
 comments: false
 ---
 
+**[2026.10]** One paper is accepted at ISSCC 2027.
+
 **[2026.02]** Became an <span style="color:red">IEEE Senior Member</span>.
 
 **[2025.07]** Became an invited <span style="color:red">IEEE CICC TPC</span> member.
